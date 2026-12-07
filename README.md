@@ -20,5 +20,3 @@ Use compatible versions of Autodesk Revit, Dynamo, and DesiteMD for the correspo
 - Kuntal Pawan Dive
 - Abhishek Dilip Patil
 - Swaraj Sudhakar Sonawane
-
-The central parametric-family work was shared. Abhishek developed the Dynamo automation script and prepared the presentation PDF, Kuntal assembled the final Revit project and surroundings, and Swaraj focused on the DesiteMD interface and 4D simulation.
